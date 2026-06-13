@@ -48,3 +48,6 @@ dist/
 *.swp
 *.swo
 *~
+
+# Uploaded resumes
+uploads/
