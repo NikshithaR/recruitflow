@@ -1,0 +1,15 @@
+Leo Kumar
+leo@email.com
+Singapore
+
+Skills: Python, FastAPI, AWS
+
+Experience:
+TechCorp - Backend Dev
+2 years - Built REST APIs
+
+Education:
+NUS - B.Tech
+2024 - CGPA 3.8
+
+Certifications: AWS Cloud Practitioner
